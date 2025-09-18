@@ -40,3 +40,10 @@
 .read-the-docs {
   color: #888;
 }
+
+.border{
+  border: 2px solid;;
+  border-color: burlywood;
+  border-radius: 10px;
+  padding: 8px;
+}
